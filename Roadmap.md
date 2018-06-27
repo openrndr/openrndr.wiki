@@ -10,6 +10,7 @@ This is a list of short to mid-term development goals for OPENRNDR
 * Documentation and a friendly API for [OPENRNDR-Panel](https://github.com/openrndr/openrndr-panel)
 * Presentation quality video player, the current video player is only suited for video processing
 * Support for webcams
+* 3D drawing primitives, either in-library or through an extension library
 
 long-term goals:
 
