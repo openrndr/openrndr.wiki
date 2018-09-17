@@ -1,7 +1,9 @@
 
 Next release will be 0.3.26
 
-It will feature
+Release preparations can be found in the [0.3.26 release branch](https://github.com/openrndr/openrndr/tree/release-0.3.26)
+
+This release will feature:
  - [easier `Composition` generation](https://github.com/openrndr/openrndr/tree/feature-composition-drawer)
  - [`ColorBufferShadow` accessors](https://github.com/openrndr/openrndr/tree/feature-colorbuffer-shadow-get-set)
  - [kotlin 1.2.70 libraries](https://github.com/openrndr/openrndr/tree/feature-kotlin-1.2.70)
