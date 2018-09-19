@@ -10,3 +10,4 @@ This release will feature:
  - [`Screenshots` a screenshot extension with up-scaling support](https://github.com/openrndr/openrndr/tree/feature-screenshot-extension)
  - [bezier bounds and `ShapeContour` offsets](https://github.com/openrndr/openrndr/tree/feature-bezier-extremes)
  - [`Shape` and `ShapeContour` boolean ops](https://github.com/openrndr/openrndr/tree/feature-bezier-extremes)
+ - [Ability to save `ColorBuffer` in JPEG format](https://github.com/daniel5gh/openrndr/tree/feature-save-colorbuffer-jpg)
