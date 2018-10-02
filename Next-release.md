@@ -5,6 +5,6 @@ Release preparations can be found in the [0.3.27 release branch](https://github.
 This release will feature:
  - [Improved API consistency](https://github.com/openrndr/openrndr/tree/feature-api-consistency)
  - [`ColorBufferShadow` map functions](https://github.com/openrndr/openrndr/tree/feature-color-buffer-shadow-map)
- - Reduced overhead from FFMPEG platform libraries 
+ - [Reduced overhead from FFMPEG platform libraries](https://github.com/openrndr/openrndr/tree/feature-ffmpeg-platform-libraries)
  - Upgrade to Gradle 4.10.2
  - Upgrade to Kotlin 1.3
