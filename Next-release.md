@@ -6,5 +6,6 @@ This release will feature:
  - [Improved API consistency](https://github.com/openrndr/openrndr/tree/feature-api-consistency)
  - [`ColorBufferShadow` map functions](https://github.com/openrndr/openrndr/tree/feature-color-buffer-shadow-map)
  - [Reduced overhead from FFMPEG platform libraries](https://github.com/openrndr/openrndr/tree/feature-ffmpeg-platform-libraries)
- - Upgrade to Gradle 4.10.2
- - Upgrade to Kotlin 1.3
+ - [Upgrade to Gradle 4.10.2](https://github.com/openrndr/openrndr/tree/feature-gradle-4.10.2)
+ - ~Upgrade to Kotlin 1.3~
+ - [Bugfix for problems with shared uniform blocks](https://github.com/openrndr/openrndr/tree/bugfix-shared-ubos)
