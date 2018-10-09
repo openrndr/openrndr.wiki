@@ -9,3 +9,4 @@ This release will feature:
  - [Upgrade to Gradle 4.10.2](https://github.com/openrndr/openrndr/tree/feature-gradle-4.10.2)
  - ~Upgrade to Kotlin 1.3~
  - [Bugfix for problems with shared uniform blocks](https://github.com/openrndr/openrndr/tree/bugfix-shared-ubos)
+ - [Bugfix for dropping multiple files on program window](https://github.com/openrndr/openrndr/tree/bugfix-glfw-filedrop)
