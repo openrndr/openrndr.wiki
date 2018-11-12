@@ -1,5 +1,7 @@
 Next release will be [`0.3.29`](https://github.com/openrndr/openrndr/tree/release-0.3.29)
 
+`0.3.29-rc1` artefacts are on Bintray
+
 ## Features
 This release will feature:
  - [`Drawer` improvements](https://github.com/openrndr/openrndr/tree/feature-drawer-improvements); notably 3d line rendering has been improved.
