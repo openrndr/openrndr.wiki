@@ -1,5 +1,6 @@
 Next release will be 0.3.29
 
+## Features
 This release will feature:
  - [`Drawer` improvements](https://github.com/openrndr/openrndr/tree/feature-drawer-improvements); notably 3d line rendering has been improved.
  - [functional interface for `Application`](https://github.com/openrndr/openrndr/tree/feature-functional-application); low-overhead API for quick sketches.
@@ -10,3 +11,22 @@ This release will feature:
  - Subtractive blending, contributed by @MinteZ
  - Automated updates to the [online API docs](https://api.openrndr.org)
  - Improved API docs for `openrndr-animatable`, contributed by @CodeCox
+
+### Functional `Application`
+
+The newly provided application builder function can be used to declare applications as simple as:
+
+```
+fun main() = application {
+    configure {
+        width = 640
+        height = 480
+    }
+
+    program {
+        extend {
+            drawer.circle(width / 2.0, height / 2.0, 100.0)
+        }
+    }
+}
+```
