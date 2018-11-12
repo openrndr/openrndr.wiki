@@ -1,4 +1,4 @@
-Next release will be 0.3.29
+Next release will be [`0.3.29`](https://github.com/openrndr/openrndr/tree/release-0.3.29)
 
 ## Features
 This release will feature:
