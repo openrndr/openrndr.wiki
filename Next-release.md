@@ -12,6 +12,7 @@ This release will feature:
  - [`CompoundBuilder` improvements](https://github.com/openrndr/openrndr/tree/feature-compound-improvements); unions / differences / intersections can now use more than 2 operands
  - Added `Program.clock` interface which can be used to override the time provided by `seconds`
  - `ScreenRecorder` uses `Program.clock` to provide time based on the frame index
+ - `ScreenRecorder` now has `maximumFrames`, `maximumDuration`, `quitAfterMaximum`, `multisample` and `frameClock` configuration options
  - Subtractive blending, contributed by @MinteZ
  - Automated updates to the [online API docs](https://api.openrndr.org)
  - Improved API docs for `openrndr-animatable`, contributed by @CodeCox
