@@ -15,6 +15,7 @@ This release will feature:
  - Subtractive blending, contributed by @MinteZ
  - Automated updates to the [online API docs](https://api.openrndr.org)
  - Improved API docs for `openrndr-animatable`, contributed by @CodeCox
+ - Multisample support through multisample `ColorBuffer` and `DepthBuffer`
 
 ### Functional `Application`
 
