@@ -1,6 +1,6 @@
 Next release will be [`0.3.29`](https://github.com/openrndr/openrndr/tree/release-0.3.29)
 
-`0.3.29-rc1` artefacts are on Bintray
+`0.3.29-rc2` artefacts are on Bintray
 
 ## Features
 This release will feature:
@@ -36,3 +36,6 @@ fun main() = application {
     }
 }
 ```
+## Api incompatibility
+
+Several APIs have been changed and OPENRNDR 0.3.29 will be binary incompatible with version 0.3.28. Add-on libraries will have to be recompiled for the 0.3.29 API.
