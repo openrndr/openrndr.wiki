@@ -1,5 +1,7 @@
 Next release will be [`0.3.30`](https://github.com/openrndr/openrndr/tree/release-0.3.30)
 
+[ ![Download](https://api.bintray.com/packages/openrndr/openrndr/openrndr/images/download.svg?version=0.3.30-rc2) ](https://bintray.com/openrndr/openrndr/openrndr/0.3.30-rc2/link)
+
 ## Features
 This release will feature:
 - Bugfix for performance bug in BufferTexture
