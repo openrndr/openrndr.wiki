@@ -1,6 +1,8 @@
 Next release will be [`0.3.31`](https://github.com/openrndr/openrndr/tree/release-0.3.31)
 ## Features
 This release will feature:
+- Upgrade to Gradle 5.0
+- Upgrade to Kotlin 1.3.11
 - Added window minimization and restore events
 - Improved clock precision
 - Added `Vector3.squaredLength` and `Vector4.squaredLength`
