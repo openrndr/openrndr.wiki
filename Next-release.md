@@ -3,11 +3,11 @@ Next release will be [`0.3.31`](https://github.com/openrndr/openrndr/tree/releas
 This release will feature:
 - Added window minimization and restore events
 - Improved clock precision
-- Added Vector3.squaredLength and Vector4.squaredLength
-- Added Vector3 / Vector3 and Vector4 / Vector4
-- Added Vector4 - Vector4
-- Fixed bug in Program.launch
-- Deprecated Debug3D, functionality will move to `orx-camera`
+- Added `Vector3.squaredLength` and `Vector4.squaredLength`
+- Added `Vector3 / Vector3` and `Vector4 / Vector4`
+- Added `Vector4 - Vector4`
+- Fixed bug in `Program.launch`
+- Deprecated `Debug3D`, functionality will move to `orx-camera`
 
 ## Api (in)compatibility
 Should be compatible with 0.3.30
