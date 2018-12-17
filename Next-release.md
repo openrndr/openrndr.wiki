@@ -10,6 +10,8 @@ This release will feature:
 - Added `Vector4 - Vector4`
 - Fixed bug in `Program.launch`
 - Deprecated `Debug3D`, functionality will move to `orx-camera`
+- Added window size limits
+- Improved fullscreen API
 
 ## Api (in)compatibility
-Should be compatible with 0.3.30
+Should be mostly compatible with 0.3.30, only the fullscreen API has changed
