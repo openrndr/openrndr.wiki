@@ -18,6 +18,7 @@ This is a listing of which versions of ORX and OPENRNDR should be used together.
  0.3.43       | 0.52
 
 note that there are more versions that should be in this table.
+This table can be built from [Bintray notifications](https://bintray.com/openrndr/notifications?offset=0&max=8&query=null&repoPath=&sortBy=)
 
 In the past `openrndr-panel` was a separate library, it is now replaced by `orx-panel` and is part of the ORX distribution.
 
