@@ -16,3 +16,14 @@ This is a listing of which versions of ORX and OPENRNDR should be used together.
  0.3.44-rc.2  | 0.53-rc.2
  0.3.44-rc.1  | 0.53-rc.1
  0.3.43       | 0.52
+
+In the past `openrndr-panel` was a separate library, it is now replaced by `orx-panel` and is part of the ORX distribution.
+
+ OPENRNDR     | ORX            | OPENRNDR-panel
+--------------|----------------|-----------------
+ 0.3.40       | 0.3.50         | 0.3.22-rc.3
+ 0.3.39       | 0.3.49         | 0.3.21
+ 0.3.38       | 0.3.48         | 0.3.20
+ 0.3.38       | 0.3.47         | 0.3.20
+ 0.3.38       | 0.3.46         | 0.3.20
+ 0.3.38       | 0.3.45         | 0.3.19
