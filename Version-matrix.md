@@ -17,6 +17,8 @@ This is a listing of which versions of ORX and OPENRNDR should be used together.
  0.3.44-rc.1  | 0.53-rc.1
  0.3.43       | 0.52
 
+note that there are more versions that should be in this table.
+
 In the past `openrndr-panel` was a separate library, it is now replaced by `orx-panel` and is part of the ORX distribution.
 
  OPENRNDR     | ORX            | OPENRNDR-panel
@@ -34,3 +36,10 @@ In the past `openrndr-panel` was a separate library, it is now replaced by `orx-
  0.3.36       | 0.3.40         | 0.3.18
  0.3.36       | 0.3.39         | 0.3.18
 
+note that there are more versions that should be in this table.
+
+Before ORX was not on Bintray and Jitpack was used. It's not advised to use these older versions, this overview is only here for those who have to support software written in old versions of OPENRNDR can not migrate to newer versions.
+
+ OPENRNDR     | ORX            | OPENRNDR-panel
+--------------|----------------|-----------------
+ 0.3.21       | 0.0.18         | 0.3.12
