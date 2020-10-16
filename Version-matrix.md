@@ -41,7 +41,7 @@ In the past `openrndr-panel` was a separate library, it is now replaced by `orx-
 
 note that there are more versions that should be in this table.
 
-Before ORX was not on Bintray and Jitpack was used. It's not advised to use these older versions, this overview is only here for those who have to support software written in old versions of OPENRNDR can not migrate to newer versions.
+Before ORX was not on Bintray and Jitpack was used. It's not advised to use these older versions, this overview is only here for those who have to support software written in old versions of OPENRNDR and can not migrate to newer versions.
 
  OPENRNDR     | ORX            | OPENRNDR-panel
 --------------|----------------|-----------------
