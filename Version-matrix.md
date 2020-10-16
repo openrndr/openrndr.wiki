@@ -2,6 +2,8 @@ This is a listing of which versions of ORX and OPENRNDR should be used together.
 
  OPENRNDR     | ORX
 --------------|------
+ 0.3.44       | 0.3.53
+ 0.3.44-rc.14 | 0.53-rc.8
  0.3.44-rc.13 | 0.53-rc.7
  0.3.44-rc.12 | 0.53-rc.6
  0.3.44-rc.11 | 0.53-rc.6
