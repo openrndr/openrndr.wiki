@@ -2,6 +2,8 @@ This is a listing of which versions of OPENRNDR, ORX and ORML should be used tog
 
  OPENRNDR     | ORX          | ORML 
 --------------|--------------|-------------
+ 0.3.45-rc.8  | 0.3.55-rc.8  | 0.3.0-rc.5
+ 0.3.45-rc.7  | 0.3.55-rc.7  | 0.3.0-rc.5
  0.3.45-rc.6  | 0.3.55-rc.6  | 0.3.0-rc.5
  0.3.45-rc.5  | 0.3.55-rc.5  | 0.3.0-rc.5
  0.3.45-rc.4  | 0.3.55-rc.4  | 0.3.0-rc.5
