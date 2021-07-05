@@ -2,6 +2,8 @@ OPENRNDR 0.4 is a future version of OPENRNDR. Version 0.4 is a continuation of 0
 
 Branch: https://github.com/openrndr/openrndr/tree/openrndr-0.4
 
+To try out the Kotlin/JS mode use the [`openrndr-js-template`](https://github.com/openrndr/openrndr-js-template)
+
 # Features
 
 * Module re-organization to avoid some circular dependencies
