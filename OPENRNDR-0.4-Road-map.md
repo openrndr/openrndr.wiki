@@ -23,7 +23,7 @@ To try out the Kotlin/JS mode use the [`openrndr-js-template`](https://github.co
  - [ ] openrndr-svg
  - [x] openrndr-utils
  
- Artifex should be converted to Kotlin MPP, but since Artifex is written in Java this is a bit of work.
+Artifex should be converted to Kotlin MPP, but since Artifex is written in Java this is a bit of work.
  
 ### WebGL back-end
  - [x] context creation
@@ -38,3 +38,11 @@ To try out the Kotlin/JS mode use the [`openrndr-js-template`](https://github.co
  - [x] support for WebGL1 extensions
  - [ ] support for WebGL2
  - [ ] font maps
+
+### Code base
+ - [ ] Move away from Spek test framework
+ - [ ] Fix openrndr-gl3 tests and run them using `setup-opengl` in Github Actions
+ - [ ] Publishing multi platform projects to Maven Central
+
+### Release
+ - [ ] Extensively test JVM target
