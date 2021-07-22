@@ -18,12 +18,12 @@ To try out the Kotlin/JS mode use the [`openrndr-js-template`](https://github.co
  - [x] openrndr-event
  - [x] openrndr-extensions
  - [x] openrndr-filter
+ - [x] openrndr-kartifex
  - [x] openrndr-math
  - [x] openrndr-shape
  - [ ] openrndr-svg
  - [x] openrndr-utils
- 
-Artifex should be converted to Kotlin MPP, but since Artifex is written in Java this is a bit of work.
+
  
 ### WebGL back-end
  - [x] context creation
@@ -43,6 +43,10 @@ Artifex should be converted to Kotlin MPP, but since Artifex is written in Java 
  - [ ] Move away from Spek test framework
  - [ ] Fix openrndr-gl3 tests and run them using `setup-opengl` in Github Actions
  - [ ] Publishing multi platform projects to Maven Central
+ - [ ] Create `openrndr-0.4` branch on `openrndr-template`, work with SNAPSHOT artifacts until release artifacts are published on Maven Central
+ - [ ] Switch from `openrndr-adopted-artifex` to `openrndr-kartifex`
 
+### Documentation
+ - [ ] Upgrade openrndr-guide to OPENRNDR 0.4
 ### Release
  - [ ] Extensively test JVM target
