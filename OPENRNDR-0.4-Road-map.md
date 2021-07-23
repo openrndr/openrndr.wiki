@@ -24,7 +24,6 @@ To try out the Kotlin/JS mode use the [`openrndr-js-template`](https://github.co
  - [ ] openrndr-svg
  - [x] openrndr-utils
 
- 
 ### WebGL back-end
  - [x] context creation
  - [x] drawing circles
@@ -43,8 +42,8 @@ To try out the Kotlin/JS mode use the [`openrndr-js-template`](https://github.co
  - [ ] Move away from Spek test framework
  - [ ] Fix openrndr-gl3 tests and run them using `setup-opengl` in Github Actions
  - [ ] Publishing multi platform projects to Maven Central
- - [ ] Create `openrndr-0.4` branch on `openrndr-template`, work with SNAPSHOT artifacts until release artifacts are published on Maven Central
- - [ ] Switch from `openrndr-adopted-artifex` to `openrndr-kartifex`
+ - [x] Create `openrndr-0.4` branch on `openrndr-template`, work with SNAPSHOT artifacts until release artifacts are published on Maven Central
+ - [x] Switch from `openrndr-adopted-artifex` to `openrndr-kartifex`
 
 ### Documentation
  - [ ] Upgrade openrndr-guide to OPENRNDR 0.4
