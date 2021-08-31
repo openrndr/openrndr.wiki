@@ -9,7 +9,7 @@ To try out the Kotlin/JS mode use the [`openrndr-js-template`](https://github.co
 * Module re-organization to avoid some circular dependencies
 * Kotlin/JS support with WebGL back-end
 
-## Kotlin/JS support
+## OPENRNDR Kotlin/JS support
  - [x] openrndr-animatable
  - [x] openrndr-binpack
  - [x] openrndr-color
@@ -23,6 +23,55 @@ To try out the Kotlin/JS mode use the [`openrndr-js-template`](https://github.co
  - [x] openrndr-shape
  - [ ] openrndr-svg
  - [x] openrndr-utils
+
+## ORX Kotlin/JS support
+ - [x] orx-camera
+ - [x] orx-color
+ - [x] orx-compositor
+ - [x] orx-easing
+ - [ ] orx-fx, partial conversion, shaders need to be converted to be compatible with WebGL
+ - [ ] orx-glslify
+ - [x] orx-gradient-descent
+ - [x] orx-image-fit
+ - [ ] orx-integral-image
+ - [ ] orx-interval-tree
+ - [ ] orx-jump-flood
+ - [ ] orx-kdtree
+ - [ ] orx-mesh-generators
+ - [x] orx-no-clear
+ - [x] orx-noise
+ - [ ] orx-obj-loader
+ - [ ] orx-palette
+ - [x] orx-quadtree
+ - [x] orx-shade-styles
+ - [x] orx-shader-phrases
+ - [x] orx-shapes
+ - [ ] orx-temporal-blur
+ - [ ] orx-time-operators
+ - [ ] orx-timer
+
+## ORX modules that will not receive Kotlin/JS support
+ * orx-boofcv
+ * orx-chataigne
+ * orx-dnk3
+ * orx-file-watcher
+ * orx-git-archiver
+ * orx-gui
+ * orx-keyframer (maybe in the future, gson and antlr dependencies make this difficult)
+ * orx-kinect-v1
+ * orx-kotlin-parser (antlr dependencies)
+ * orx-olive
+ * orx-midi
+ * orx-osc
+ * orx-panel
+ * orx-poisson-fill
+ * orx-rabbit-control
+ * orx-realsense2
+ * orx-runway (gson dependencies)
+ * orx-syphon
+ * orx-tensorflow
+ * orx-triangulation
+ * orx-video-profiles (contains ffmpeg specific code)
 
 ### WebGL back-end
  - [x] context creation
@@ -38,14 +87,29 @@ To try out the Kotlin/JS mode use the [`openrndr-js-template`](https://github.co
  - [ ] support for WebGL2
  - [ ] font maps
 
-### Code base
+### OPENRNDR Code base
  - [ ] Move away from Spek test framework
  - [ ] Fix openrndr-gl3 tests and run them using `setup-opengl` in Github Actions
- - [ ] Publishing multi platform projects to Maven Central
+ - [x] Publishing multi platform projects to Maven Central
  - [x] Create `openrndr-0.4` branch on `openrndr-template`, work with SNAPSHOT artifacts until release artifacts are published on Maven Central
  - [x] Switch from `openrndr-adopted-artifex` to `openrndr-kartifex`
+ - [ ] Remove `openrndr-adopted-artifex` from repository
+
+### ORX Code base
+ - [ ] Use the same documentation system that is used for ORML
+ - [ ] Reimplement screenshotting task and github workflow
+
+### ORML Code base
+ - [ ] Merge documentation in 0.3 branch in master
+ - [ ] Move all models out of the repository
 
 ### Documentation
  - [ ] Upgrade openrndr-guide to OPENRNDR 0.4
+
 ### Release
  - [ ] Extensively test JVM target
+ - [ ] Document changes
+ - [ ] Document migration
+
+### Research
+ - [ ] See how the Kotlin/JS OPENRNDR can integrate with other web frameworks. 
