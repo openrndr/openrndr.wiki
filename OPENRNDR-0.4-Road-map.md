@@ -50,28 +50,30 @@ To try out the Kotlin/JS mode use the [`openrndr-js-template`](https://github.co
  - [ ] orx-time-operators
  - [ ] orx-timer
 
-## ORX modules that will not receive Kotlin/JS support
- * orx-boofcv
- * orx-chataigne
- * orx-dnk3
- * orx-file-watcher
- * orx-git-archiver
- * orx-gui
- * orx-keyframer (maybe in the future, gson and antlr dependencies make this difficult)
- * orx-kinect-v1
- * orx-kotlin-parser (antlr dependencies)
- * orx-olive
- * orx-midi
- * orx-osc
- * orx-panel
- * orx-poisson-fill
- * orx-rabbit-control
- * orx-realsense2
- * orx-runway (gson dependencies)
- * orx-syphon
- * orx-tensorflow
- * orx-triangulation
- * orx-video-profiles (contains ffmpeg specific code)
+## ORX modules that will not receive Kotlin/JS support.
+The modules' build scripts need to be converted to Gradle Kotlin DSL. Modules with 📷 have demos that should be used with the collectScreenshots task.
+
+ - [x] orx-boofcv 📷
+ - [ ] orx-chataigne
+ - [ ] orx-dnk3 📷
+ - [ ] orx-file-watcher
+ - [ ] orx-git-archiver
+ - [ ] orx-gui 📷
+ - [ ] orx-keyframer 📷 (maybe in the future, gson and antlr dependencies make this difficult)
+ - [ ] orx-kinect-v1 (native libraries)
+ - [ ] orx-kotlin-parser (antlr dependencies)
+ - [ ] orx-olive 📷 (native libraries)
+ - [ ] orx-midi (java libraries)
+ - [ ] orx-osc (java libraries)
+ - [ ] orx-panel (better alternatives)
+ - [ ] orx-poisson-fill 📷 (poor fp32 render target support on WebGL)
+ - [ ] orx-rabbit-control
+ - [ ] orx-realsense2 (native libraries)
+ - [ ] orx-runway (gson dependencies)
+ - [ ] orx-syphon (native libraries)
+ - [ ] orx-tensorflow (native libraries)
+ - [ ] orx-triangulation 📷 (kotlin/jvm libraries)
+ - [ ] orx-video-profiles (contains ffmpeg specific code)
 
 ### WebGL back-end
  - [x] context creation
@@ -97,8 +99,9 @@ To try out the Kotlin/JS mode use the [`openrndr-js-template`](https://github.co
 
 ### ORX Code base
  - [ ] Use the same documentation system that is used for ORML
- - [ ] Reimplement screenshotting task and github workflow
-
+ - [ ] Reimplement screenshotting task and GitHub workflow
+   - [x] Gradle tasks in buildSrc
+   - [ ] GitHhub workflow
 ### ORML Code base
  - [ ] Merge documentation in 0.3 branch in master
  - [ ] Move all models out of the repository
