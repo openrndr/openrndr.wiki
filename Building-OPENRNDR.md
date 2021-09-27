@@ -46,4 +46,4 @@ This guide will also detail how to set up your forks, so you can easily contribu
     This is the most important part, as this makes your openrndr-template a composite build.
 6. That's it! You might have to refresh your Gradle settings in IntelliJ for the new configuration to take effect.
 
-PS: Run `git fetch --all` to fetch changes from both `origin` and `upstream`.
+PS: Run `git fetch --all` in openrndr/orx repositories to fetch changes from both `origin` and `upstream`.
