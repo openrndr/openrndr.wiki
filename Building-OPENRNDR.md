@@ -25,9 +25,9 @@ This guide will also detail how to set up your forks, so you can easily contribu
     ```
 4. We will be adding a new remote to pull in changes from upstream openrndr/orx.
     ```sh
-    (in openrndr directory)
+    # (in openrndr directory)
     > git remote add upstream git@github.com:openrndr/openrndr.git
-    (in orx directory)
+    # (in orx directory)
     > git remote add upstream git@github.com:openrndr/orx.git
     ```
     You can verify you did this correctly by running the command in step 3 again.
