@@ -47,3 +47,11 @@ This guide will also detail how to set up your forks, so you can easily contribu
 6. That's it! You might have to refresh your Gradle settings in IntelliJ for the new configuration to take effect.
 
 PS: Run `git fetch --all` in openrndr/orx repositories to fetch changes from both `origin` and `upstream`.
+
+### Composite build issues
+
+It is true that it might not always go this smoothly. For example, every once in a while, IntelliJ may try to convince you that OPENRNDR's Drawer is broken in some way:
+
+![](https://i.imgur.com/nG7hZTt.png)
+
+You will have to open up the context menu for `openrndr` in the Gradle menu and select *Reload Gradle Project*. Do not expect that selecting the catch-all *Reload All Gradle Projects* will have the same effect (it won't).
