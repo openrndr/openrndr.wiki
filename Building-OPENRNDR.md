@@ -1,5 +1,3 @@
-# Building OPENRNDR
-
 These are instructions for building OPENRNDR from the master branch. 
 
 ## Simple OPENRNDR build
