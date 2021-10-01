@@ -12,4 +12,4 @@ For graphics related crashes, this will make _OPENGL_ much more verbose, which c
 -Dorg.openrndr.gl3.debug=true
 ```
 
-The can be both set, separated by a space, in the `VM Options` field under `Run/Debug configurations` in IntelliJ Idea.
+They can be both set, separated by a space, in the `VM Options` field under `Run/Debug configurations` in IntelliJ Idea.
