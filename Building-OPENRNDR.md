@@ -48,6 +48,8 @@ PS: Run `git fetch --all` in openrndr/orx repositories to fetch changes from bot
 
 ### Composite build issues
 
+IntelliJ might not work nicely with composite builds. One known fix is to have openrndr, orx and your openrndr-related projects all in one folder and then open that folder in IntelliJ.
+
 It is true that it might not always go this smoothly. For example, every once in a while, IntelliJ may try to convince you that OPENRNDR's Drawer is broken in some way:
 
 ![](https://i.imgur.com/nG7hZTt.png)
