@@ -5,7 +5,7 @@ These are instructions for building OPENRNDR from the master branch.
 ```sh
 > git clone https://github.com/openrndr/openrndr
 > cd openrndr
-> ./gradlew publishToMavenLocal -Prelease.version=0.5.1-SNAPSHOT
+> ./gradlew publishToMavenLocal -P"release.version=0.5.1-SNAPSHOT"
 ```
 
 ## Advanced OPENRNDR build: Setting up a Gradle composite build with a fork-based workflow.
