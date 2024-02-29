@@ -1,4 +1,4 @@
-These are instructions for building OPENRNDR and ORX from the master branch, in case you want to start contributing to them.
+These are instructions for building OPENRNDR and ORX from the master branch, in case you want to start contributing to them. Typically you will clone at least three repositories: [openrndr](https://github.com/openrndr/openrndr) (the core), [orx](https://github.com/openrndr/orx) (the extensions, called addons or libraries in other frameworks) and [openrndr-template](https://github.com/openrndr/openrndr-template) which uses openrndr and orx and is what you typically use to write openrndr based projects.
 
 1. Fork [OPENRNDR](https://github.com/openrndr/openrndr)
 2. Fork [ORX](https://github.com/openrndr/orx).
@@ -24,7 +24,7 @@ Note down the produced version. Something like `0.4.5-SNAPSHOT`.
 Note down the produced version. Something like `0.4.5-SNAPSHOT`.
 ```
 
-4. Open `gradle/libs.versions.toml` in your local `openrndr-template` and enter the orx and openrndr versions you noted down earlier in the lines starting with `openrndr = "..."` and `orx = "..."`. That way your template will be using the local snapshot you built earlier, instead of the latest "official" release.
+4. Open `gradle/libs.versions.toml` in your local [`openrndr-template`](https://github.com/openrndr/openrndr-template) folder and enter the orx and openrndr versions you noted down earlier in the lines starting with `openrndr = "..."` and `orx = "..."`. That way your template will use the local snapshot you built earlier, instead of the latest "official" release.
 
 Note: the reason to fetch the tags above is to make sure the right snapshot version is produced by `publishToMavenLocal`.
 
