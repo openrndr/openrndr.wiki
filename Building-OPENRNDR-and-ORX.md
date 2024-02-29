@@ -1,0 +1,53 @@
+These are instructions for building OPENRNDR and ORX from the master branch, in case you want to start contributing to them.
+
+1. Fork [OPENRNDR](https://github.com/openrndr/openrndr)
+2. Fork [ORX](https://github.com/openrndr/orx).
+3. Download a copy of each fork to your computer and build them, installing Maven artifacts in your local Maven repository:
+
+```sh
+> git clone https://github.com/[YOUR_USERNAME]/openrndr
+> cd openrndr
+> git remote add upstream git@github.com:openrndr/openrndr.git
+> git fetch --tags upstream
+> git push --tags
+> ./gradlew publishToMavenLocal snapshot
+
+Note down the produced version. Something like `0.4.5-SNAPSHOT`.
+
+> git clone https://github.com/[YOUR_USERNAME]/orx
+> cd orx
+> git remote add upstream git@github.com:openrndr/orx.git
+> git fetch --tags upstream
+> git push --tags
+> ./gradlew publishToMavenLocal snapshot
+
+Note down the produced version. Something like `0.4.5-SNAPSHOT`.
+```
+
+4. Open `gradle/libs.versions.toml` in your local `openrndr-template` and enter the orx and openrndr versions you noted down earlier in the lines starting with `openrndr = "..."` and `orx = "..."`. That way your template will be using the local snapshot you built earlier, instead of the latest "official" release.
+
+Note: the reason to fetch the tags above is to make sure the right snapshot version is produced by `publishToMavenLocal`.
+
+## Getting the latest changes for openrndr and orx
+
+To obtain the latest changes you can run `git pull upstream master` in `openrndr/` and in `orx`.
+
+## Submitting your changes and creating a pull request
+
+If you made changes to openrndr, consider creating a [demo](https://github.com/openrndr/openrndr/tree/master/openrndr-demos) or a [test](https://github.com/openrndr/openrndr/tree/master/openrndr-shape/src/commonTest/kotlin) in the right folder.
+
+If your changes add new features to orx instead, consider adding a [demo](https://github.com/openrndr/orx/tree/master/orx-compositor/src/jvmDemo/kotlin) as an example of how that feature.
+
+Next,
+
+```sh
+# Create a branch and decide a meaningful branch name
+> git checkout -b aMeaningfulBranchName
+# Add the relevant files to this branch, commit and push them to your repo
+> git add ...
+> git add ...
+> git commit -m "A meaningful description of your fix or feature"
+> git push --set-upstream origin aMeaningfulBranchName
+```
+
+Finally visit GitHub and create a pull request for this branch.
