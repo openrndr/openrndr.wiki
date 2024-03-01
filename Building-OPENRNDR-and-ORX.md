@@ -12,7 +12,7 @@ These are instructions for building OPENRNDR and ORX from the master branch, in 
 > git push --tags
 > ./gradlew publishToMavenLocal snapshot
 
-Note down the produced version. Something like `0.4.5-SNAPSHOT`.
+# Note down the produced version. Something like `0.?.?-SNAPSHOT`.
 
 > git clone https://github.com/[YOUR_USERNAME]/orx
 > cd orx
@@ -21,22 +21,30 @@ Note down the produced version. Something like `0.4.5-SNAPSHOT`.
 > git push --tags
 > ./gradlew publishToMavenLocal snapshot
 
-Note down the produced version. Something like `0.4.5-SNAPSHOT`.
+# Note down the produced version. Something like `0.?.?-SNAPSHOT`.
 ```
 
-4. Open `gradle/libs.versions.toml` in your local [`openrndr-template`](https://github.com/openrndr/openrndr-template) folder and enter the orx and openrndr versions you noted down earlier in the lines starting with `openrndr = "..."` and `orx = "..."`. That way your template will use the local snapshot you built earlier, instead of the latest "official" release.
+4. Open your local copy of [`gradle/libs.versions.toml`](https://github.com/openrndr/openrndr-template/blob/master/gradle/libs.versions.toml) and enter the orx and openrndr versions you noted down earlier in the lines starting with `openrndr = "..."` and `orx = "..."`. That way your template will use the local snapshot you built earlier, instead of the latest "official" release.
 
 Note: the reason to fetch the tags above is to make sure the right snapshot version is produced by `publishToMavenLocal`.
 
-## Getting the latest changes for openrndr and orx
+## Getting the latest changes in openrndr and orx
 
-To obtain the latest changes you can run `git pull upstream master` in `openrndr/` and in `orx`.
+Lets say some time has passed and the code has changed upstream.
+To obtain the latest changes you can run the following lines in both the openrndr and orx folders.
+
+```sh
+> git pull upstream master
+> git fetch --tags upstream
+> git push --tags
+> ./gradlew publishToMavenLocal snapshot
+```
 
 ## Submitting your changes and creating a pull request
 
-If you made changes to openrndr, consider creating a [demo](https://github.com/openrndr/openrndr/tree/master/openrndr-demos) or a [test](https://github.com/openrndr/openrndr/tree/master/openrndr-shape/src/commonTest/kotlin) in the right folder.
+If you made changes to _openrndr_, consider creating a [demo](https://github.com/openrndr/openrndr/tree/master/openrndr-demos) or a [test](https://github.com/openrndr/openrndr/tree/master/openrndr-shape/src/commonTest/kotlin) in the right folder.
 
-If your changes add new features to orx instead, consider adding a [demo](https://github.com/openrndr/orx/tree/master/orx-compositor/src/jvmDemo/kotlin) as an example of how that feature.
+If your changes add new features to _orx_ instead, consider adding one or more [demos](https://github.com/openrndr/orx/tree/master/orx-compositor/src/jvmDemo/kotlin) as an example of how that feature can be used.
 
 Next,
 
@@ -50,4 +58,4 @@ Next,
 > git push --set-upstream origin aMeaningfulBranchName
 ```
 
-Finally visit GitHub and create a pull request for this branch.
+Finally visit GitHub to create a pull request for this branch.
