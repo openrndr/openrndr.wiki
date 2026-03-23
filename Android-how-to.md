@@ -10,8 +10,8 @@ The openrndr repository has a development branch for Android support. It can be 
 ```
 git clone https://github.com/openrndr/openrndr.git
 cd openrndr/
-git checkout feature-wasmjs-support
-./gradlew publishToMavenLocal -Prelease.version=0.5.0-WASM-SNAPSHOT
+git checkout feature-android-support
+./gradlew publishToMavenLocal -Prelease.version=0.5.0-ANDROID-SNAPSHOT
 ```
 
 ... to be continued ...
