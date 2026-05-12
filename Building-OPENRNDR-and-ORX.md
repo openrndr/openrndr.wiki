@@ -46,6 +46,8 @@ If you made changes to _openrndr_, consider creating a [demo](https://github.com
 
 If your changes add new features to _orx_ instead, consider adding one or more [demos](https://github.com/openrndr/orx/tree/master/orx-compositor/src/jvmDemo/kotlin) as an example of how that feature can be used.
 
+Make sure [all tests pass](https://github.com/openrndr/openrndr/wiki/Running-tests).
+
 Next,
 
 ```sh
